@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment and secrets
+.env
+.venv/
+venv/
+
+# Runtime generated artifacts
+uploads/
+analyzed/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
